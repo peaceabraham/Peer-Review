@@ -1,0 +1,23 @@
+[project]
+name = "Peer-Review"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/Peer-Review/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.Peer-Review]
+path = "contracts/Peer-Review.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
